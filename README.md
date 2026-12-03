@@ -52,6 +52,7 @@ Please see [CONTRIBUTING](https://github.com/smayzes/awesome-blackfriday/blob/ma
 * [Pluginmate](https://pluginmate.com) All paid Photoshop plugins 30%.
 * [Vmware](http://store.vmware.com/store/vmware/en_US/home) Up to 55% off.
 * [Source Store](https://madebysource.com/black-friday-2016/) Photoshop & Sketch plugins discounted 50-70% off.
+* [Taskade Genesis](https://www.taskade.com/pricing) Taskade Genesis turns one prompt into a working app. Code `CYBER` takes 30% off the first year on a yearly plan for new subscribers through December 31, 2026.
 
 ## Apps
 
